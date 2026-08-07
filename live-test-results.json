@@ -1,0 +1,3753 @@
+{
+  "timestamp": "2026-08-07T09:36:46.574Z",
+  "timestampLocal": "08/07/2026, 12:36:46 GMT+3",
+  "base": "http://localhost:20128",
+  "dataDir": "C:\\Users\\QUANTUM\\.omniroute",
+  "tested": 468,
+  "working": 52,
+  "failed": 416,
+  "results": [
+    {
+      "model": "agentrouter/claude-opus-4-8",
+      "provider": "agentrouter",
+      "working": true,
+      "latencyMs": 5685,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "agentrouter/claude-opus-5",
+      "provider": "agentrouter",
+      "working": false,
+      "latencyMs": 20600,
+      "httpStatus": 400,
+      "error": "[400]: output_config.effort: requires ***.type to be enabled (rule_id=claude_effort_requires_thinking) [trace_id=07d3cfd38a6a2a845dcc652c428b1321] (request id: 20260807172838200602000rqhw4d0ipVFJY)"
+    },
+    {
+      "model": "agentrouter/gpt-5.6-sol",
+      "provider": "agentrouter",
+      "working": true,
+      "latencyMs": 6509,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cursor/auto",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 62,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/composer-2.5-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 56,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/composer-2.5",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 52,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/composer-2-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 47,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/composer-2",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 52,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-none",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 51,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-none-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-low-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 23,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-medium-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 27,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 29,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 16,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-extra-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.5-extra-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-low-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 23,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-medium-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 23,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 26,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 32,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-xhigh-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 33,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-mini-none",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 29,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-mini-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 25,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-mini-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 40,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-mini-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 47,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-mini-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 47,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-nano-none",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 41,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-nano-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 42,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-nano-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 39,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-nano-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 32,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.4-nano-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 25,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-spark-preview-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-spark-preview",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-spark-preview-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 23,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-spark-preview-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-low-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 27,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 28,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 9,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 24,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 30,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 29,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.3-codex-xhigh-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 25,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 29,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-low-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 12,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 25,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gpt-5.2-xhigh-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 23,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 23,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-low-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-medium-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 24,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 24,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 25,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-xhigh-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-max-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-low-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-medium-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-high-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-xhigh-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-8-thinking-max-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 26,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 5,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-thinking-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-thinking-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-thinking-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-thinking-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-fable-5-thinking-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-thinking-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 24,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-thinking-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 25,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-thinking-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 26,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-thinking-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-sonnet-5-thinking-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 24,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 10,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-thinking-low",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-thinking-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-thinking-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-thinking-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 22,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-opus-4-7-thinking-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-opus-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-opus-high-thinking",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-opus-high-thinking-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-opus-max",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 21,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-opus-max-thinking",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-opus-max-thinking-fast",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-sonnet-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.6-sonnet-medium-thinking",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.5-sonnet",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/claude-4.5-sonnet-thinking",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gemini-3.1-pro",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/gemini-3-flash",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 15,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.3",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 15,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.5-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 16,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.5-fast-medium",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 16,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.5-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 17,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.5-fast-high",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.5-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 20,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/grok-4.5-fast-xhigh",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 19,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "cursor/kimi-k2.5",
+      "provider": "cursor",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: cursor"
+    },
+    {
+      "model": "opencode/big-pickle",
+      "provider": "opencode",
+      "working": true,
+      "latencyMs": 3951,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "opencode/deepseek-v4-flash-free",
+      "provider": "opencode",
+      "working": true,
+      "latencyMs": 3908,
+      "httpStatus": 200,
+      "empty": true
+    },
+    {
+      "model": "opencode/mimo-v2.5-free",
+      "provider": "opencode",
+      "working": false,
+      "latencyMs": 4192,
+      "httpStatus": 502,
+      "error": "[opencode-zen/mimo-v2.5-free] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "opencode/hy3-free",
+      "provider": "opencode",
+      "working": false,
+      "latencyMs": 3656,
+      "httpStatus": 401,
+      "error": "[401]: Model hy3-free is not supported"
+    },
+    {
+      "model": "opencode/nemotron-3-ultra-free",
+      "provider": "opencode",
+      "working": true,
+      "latencyMs": 3274,
+      "httpStatus": 200,
+      "content": "The user asks: \"Reply with exactly: OK\". That is a simple request"
+    },
+    {
+      "model": "opencode/north-mini-code-free",
+      "provider": "opencode",
+      "working": false,
+      "latencyMs": 6021,
+      "httpStatus": 401,
+      "error": "[401]: Error from provider (Console): Upstream request failed: [401] Provider returned error"
+    },
+    {
+      "model": "cloudflare-ai/@cf/meta/llama-3.3-70b-instruct",
+      "provider": "cloudflare-ai",
+      "working": false,
+      "latencyMs": 481,
+      "httpStatus": 400,
+      "error": "[400]: {\\"
+    },
+    {
+      "model": "cloudflare-ai/@cf/meta/llama-3.1-8b-instruct",
+      "provider": "cloudflare-ai",
+      "working": false,
+      "latencyMs": 10008,
+      "httpStatus": 410,
+      "error": "[cloudflare-ai/@cf/meta/llama-3.1-8b-instruct] [410]: {\\"
+    },
+    {
+      "model": "cloudflare-ai/@cf/google/gemma-3-12b-it",
+      "provider": "cloudflare-ai",
+      "working": false,
+      "latencyMs": 17747,
+      "httpStatus": 403,
+      "error": "[cloudflare-ai/@cf/google/gemma-3-12b-it] [403]: {\\"
+    },
+    {
+      "model": "cloudflare-ai/@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 2192,
+      "httpStatus": 200,
+      "content": "OK."
+    },
+    {
+      "model": "cloudflare-ai/@cf/qwen/qwen2.5-coder-15b-instruct",
+      "provider": "cloudflare-ai",
+      "working": false,
+      "latencyMs": 1881,
+      "httpStatus": 400,
+      "error": "[400]: {\\"
+    },
+    {
+      "model": "cloudflare-ai/@cf/qwen/qwen2.5-coder-32b-instruct",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 890,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cloudflare-ai/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 1459,
+      "httpStatus": 200,
+      "empty": true
+    },
+    {
+      "model": "cloudflare-ai/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 4599,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cloudflare-ai/@cf/meta/llama-3.2-3b-instruct",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 3420,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cloudflare-ai/@cf/qwen/qwq-32b",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 3898,
+      "httpStatus": 200,
+      "content": "Okay, the user wants me to reply with exactly \"OK\". Let me make"
+    },
+    {
+      "model": "cloudflare-ai/@cf/zai-org/glm-4.7-flash",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 1259,
+      "httpStatus": 200,
+      "content": "1.  **Analyze the Request:** The user wants a reply containing *"
+    },
+    {
+      "model": "cloudflare-ai/@cf/moonshotai/kimi-k2.6",
+      "provider": "cloudflare-ai",
+      "working": false,
+      "latencyMs": 14790,
+      "httpStatus": 403,
+      "error": "[cloudflare-ai/@cf/moonshotai/kimi-k2.6] [403]: {\\"
+    },
+    {
+      "model": "cloudflare-ai/@cf/google/gemma-4-26b-a4b-it",
+      "provider": "cloudflare-ai",
+      "working": true,
+      "latencyMs": 984,
+      "httpStatus": 200,
+      "empty": true
+    },
+    {
+      "model": "dahl/MiniMaxAI/MiniMax-M2.7",
+      "provider": "dahl",
+      "working": true,
+      "latencyMs": 1061,
+      "httpStatus": 200,
+      "content": "<think>The user says: \"Reply with exactly: OK\". The user wants a response"
+    },
+    {
+      "model": "dahl/moonshotai/Kimi-K2.6",
+      "provider": "dahl",
+      "working": true,
+      "latencyMs": 49451,
+      "httpStatus": 200,
+      "content": "OK </think> Error: The response must contain only \"OK\" without any additional"
+    },
+    {
+      "model": "mimocode/mimo-auto",
+      "provider": "mimocode",
+      "working": false,
+      "latencyMs": 1167,
+      "httpStatus": 400,
+      "error": "[400]: Unsupported model mimo-auto"
+    },
+    {
+      "model": "baseten/moonshotai/Kimi-K2.6",
+      "provider": "baseten",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: baseten"
+    },
+    {
+      "model": "baseten/deepseek-ai/DeepSeek-V4-Pro",
+      "provider": "baseten",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: baseten"
+    },
+    {
+      "model": "baseten/zai-org/GLM-5",
+      "provider": "baseten",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: baseten"
+    },
+    {
+      "model": "baseten/MiniMaxAI/MiniMax-M2.5",
+      "provider": "baseten",
+      "working": false,
+      "latencyMs": 6,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: baseten"
+    },
+    {
+      "model": "baseten/nvidia/Nemotron-120B-A12B",
+      "provider": "baseten",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: baseten"
+    },
+    {
+      "model": "baseten/openai/gpt-oss-120b",
+      "provider": "baseten",
+      "working": false,
+      "latencyMs": 6,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: baseten"
+    },
+    {
+      "model": "agnes/agnes-2.0-flash",
+      "provider": "agnes",
+      "working": false,
+      "latencyMs": 65013,
+      "error": "The operation timed out."
+    },
+    {
+      "model": "agnes/agnes-1.5-flash",
+      "provider": "agnes",
+      "working": false,
+      "latencyMs": 12058,
+      "httpStatus": 503,
+      "error": "[agnes/agnes-1.5-flash] [503]: No available channel for model agnes-1.5-flash under group default (distributor) (request id: 20260807092849252354305nyBXFQQm) (reset after 3s)"
+    },
+    {
+      "model": "aion/aion-labs/aion-3.0",
+      "provider": "aion",
+      "working": true,
+      "latencyMs": 1758,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "aion/aion-labs/aion-3.0-mini",
+      "provider": "aion",
+      "working": true,
+      "latencyMs": 2559,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "aion/aion-labs/aion-2.5",
+      "provider": "aion",
+      "working": true,
+      "latencyMs": 2345,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "aion/aion-labs/aion-2.0",
+      "provider": "aion",
+      "working": true,
+      "latencyMs": 2278,
+      "httpStatus": 200,
+      "content": "OK\". That is a bit confusing. Let me re-read the user's message"
+    },
+    {
+      "model": "aion/aion-labs/aion-rp-llama-3.1-8b",
+      "provider": "aion",
+      "working": true,
+      "latencyMs": 1369,
+      "httpStatus": 200,
+      "content": "<rules>\n- Use natural language, with punctuation, capitalization, and spelling"
+    },
+    {
+      "model": "tokenrouter/minimax-3",
+      "provider": "tokenrouter",
+      "working": false,
+      "latencyMs": 8774,
+      "httpStatus": 503,
+      "error": "[tokenrouter/minimax-3] [503]: No available channel for model minimax-3 under group default (distributor) (request id: 20260807092855149705807DwdQ2Dq9) (reset after 1s)"
+    },
+    {
+      "model": "tokenrouter/deepseek-v4-pro",
+      "provider": "tokenrouter",
+      "working": false,
+      "latencyMs": 13225,
+      "httpStatus": 503,
+      "error": "[tokenrouter/deepseek-v4-pro] [503]: No available channel for model deepseek-v4-pro under group default (distributor) (request id: 20260807092900379245033EcsXZnBQ) (reset after 2s)"
+    },
+    {
+      "model": "tokenrouter/deepseek-v4-flash",
+      "provider": "tokenrouter",
+      "working": false,
+      "latencyMs": 9957,
+      "httpStatus": 503,
+      "error": "[tokenrouter/deepseek-v4-flash] [503]: No available channel for model deepseek-v4-flash under group default (distributor) (request id: 20260807092859141224087sWJRpcIO) (reset after 1s)"
+    },
+    {
+      "model": "bazaarlink/auto:free",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 12566,
+      "httpStatus": 502,
+      "error": "[bazaarlink/auto:free] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "bazaarlink/claude-opus-4.7",
+      "provider": "bazaarlink",
+      "working": true,
+      "latencyMs": 19107,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "bazaarlink/claude-sonnet-4.6",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 13726,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient credits. Please top up to continue."
+    },
+    {
+      "model": "bazaarlink/claude-haiku-4.5",
+      "provider": "bazaarlink",
+      "working": true,
+      "latencyMs": 8350,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "bazaarlink/gpt-5.5",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 14629,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient credits. Please top up to continue."
+    },
+    {
+      "model": "bazaarlink/gpt-5.4",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 11136,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient credits. Please top up to continue."
+    },
+    {
+      "model": "bazaarlink/gpt-5.4-mini",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 11069,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient credits. Please top up to continue."
+    },
+    {
+      "model": "bazaarlink/gpt-5.4-nano",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 11751,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient credits. Please top up to continue."
+    },
+    {
+      "model": "bazaarlink/grok-4.3",
+      "provider": "bazaarlink",
+      "working": true,
+      "latencyMs": 8489,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "bazaarlink/grok-4.20",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 9,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/gemini-3.1-pro-preview",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/gemini-3-flash-preview",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/gemini-3.1-flash-lite-preview",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/gemma-4-31b-it",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/gemma-4-26b-a4b-it",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/deepseek-v3.2",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/kimi-k2.6",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 12,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/kimi-k2.5",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 12,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/glm-5.1",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/glm-5",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/mimo-v2.5-pro",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/mimo-v2.5",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 9,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/minimax-m3",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/minimax-m2.7",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/minimax-m2.5",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/llama-4-maverick",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/llama-4-scout",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/llama-3.3-70b-instruct",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 31,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/qwen3.6-plus",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 9,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/mistral-large-2512",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 9,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/mistral-medium-3.1",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/mistral-small-2603",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 8,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "bazaarlink/nemotron-3-super-120b-a12b",
+      "provider": "bazaarlink",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: bazaarlink"
+    },
+    {
+      "model": "blackbox/claude-fable-5",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 15345,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=claude-fable-5. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/claude-opus-4.8",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 15274,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=claude-opus-4.8. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/claude-sonnet-5",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 17501,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=claude-sonnet-5. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/claude-sonnet-4.6",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 15801,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=claude-sonnet-4.6. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/gpt-5.5",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 6427,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/gpt-5.4-pro",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 6574,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=gpt-5.4-pro. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/gpt-5.4",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 6127,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=gpt-5.4. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/gpt-5.3-codex",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 5765,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=gpt-5.3-codex. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/gpt-5.4-nano",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 6332,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=gpt-5.4-nano. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/deepseek-v4-flash",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 7411,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=deepseek-v4-flash. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "blackbox/grok-4.3",
+      "provider": "blackbox",
+      "working": false,
+      "latencyMs": 5417,
+      "httpStatus": 400,
+      "error": "[400]: {'error': '/chat/completions: Invalid model name passed in model=grok-4.3. Call `/v1/models` to view available models for your key.'}"
+    },
+    {
+      "model": "bluesminds/gpt-4o",
+      "provider": "bluesminds",
+      "working": true,
+      "latencyMs": 1702,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "bluesminds/gpt-4o-mini",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 46006,
+      "httpStatus": 429,
+      "error": "[bluesminds/gpt-4o-mini] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/gpt-4.1",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 21383,
+      "httpStatus": 429,
+      "error": "[bluesminds/gpt-4.1] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/gpt-4.1-mini",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 5972,
+      "httpStatus": 503,
+      "error": "[bluesminds/gpt-4.1-mini] [503]: No available channel for model gpt-4.1-mini under group default (distributor) (request id: 202608070929508897602888268d9d62ORxk06y) (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/gpt-4.1-nano",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 9969,
+      "httpStatus": 503,
+      "error": "[bluesminds/gpt-4.1-nano] [503]: No available channel for model gpt-4.1-nano under group default (distributor) (request id: 202608070929556520072458268d9d6HgxyyxX2) (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/claude-sonnet-4-5",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 34677,
+      "httpStatus": 429,
+      "error": "[bluesminds/claude-sonnet-4-5] [429]: Unknown error (reset after 2s)"
+    },
+    {
+      "model": "bluesminds/claude-haiku-4-5",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 28714,
+      "httpStatus": 429,
+      "error": "[bluesminds/claude-haiku-4-5] [429]: Unknown error (reset after 6s)"
+    },
+    {
+      "model": "bluesminds/gemini-2.0-flash",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 38222,
+      "httpStatus": 429,
+      "error": "[bluesminds/gemini-2.0-flash] [429]: Unknown error (reset after 2s)"
+    },
+    {
+      "model": "bluesminds/gemini-2.0-flash-exp",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 24463,
+      "httpStatus": 429,
+      "error": "[bluesminds/gemini-2.0-flash-exp] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/deepseek-reasoner",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 31933,
+      "httpStatus": 429,
+      "error": "[bluesminds/deepseek-reasoner] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/deepseek-chat",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 32585,
+      "httpStatus": 503,
+      "error": "[bluesminds/deepseek-chat] [503]: No available channel for model deepseek-chat under group default (distributor) (request id: 202608070930500920817178268d9d69W1nlCEt) (reset after 1s)"
+    },
+    {
+      "model": "bluesminds/qwen-plus",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 24036,
+      "httpStatus": 503,
+      "error": "[bluesminds/qwen-plus] [503]: No available channel for model qwen-plus under group default (distributor) (request id: 202608070930441471621888268d9d6aInN0BqC) (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/qwen-turbo",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 26750,
+      "httpStatus": 503,
+      "error": "[bluesminds/qwen-turbo] [503]: No available channel for model qwen-turbo under group default (distributor) (request id: 202608070930482039326968268d9d63iFkVUR7) (reset after 2s)"
+    },
+    {
+      "model": "bluesminds/kimi-k2",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 19386,
+      "httpStatus": 503,
+      "error": "[bluesminds/kimi-k2] [503]: No available channel for model moonshotai/Kimi-K2 under group default (distributor) (request id: 202608070930478457440518268d9d6sR7hDVKv) (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/kimi-k2-thinking",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 18365,
+      "httpStatus": 503,
+      "error": "[bluesminds/kimi-k2-thinking] [503]: No available channel for model kimi-k2-thinking under group default (distributor) (request id: 202608070930474838115928268d9d6VtyScOcE) (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/glm-4.7",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 13797,
+      "httpStatus": 503,
+      "error": "[bluesminds/glm-4.7] [503]: No available channel for model glm-4.7 under group default (distributor) (request id: 202608070930504884811438268d9d6OqguQlLy) (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/glm-4-flash",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 23523,
+      "httpStatus": 429,
+      "error": "[bluesminds/glm-4-flash] [429]: Unknown error (reset after 6s)"
+    },
+    {
+      "model": "bluesminds/minimax-m2.5",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 35573,
+      "httpStatus": 429,
+      "error": "[bluesminds/minimax-m2.5] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/claude-opus-4-5",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 15326,
+      "httpStatus": 429,
+      "error": "[bluesminds/claude-opus-4-5] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/gemini-2.5-pro",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 15734,
+      "httpStatus": 429,
+      "error": "[bluesminds/gemini-2.5-pro] [429]: Unknown error (reset after 2s)"
+    },
+    {
+      "model": "bluesminds/grok-3",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 33334,
+      "httpStatus": 429,
+      "error": "[bluesminds/grok-3] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "bluesminds/qwen-max",
+      "provider": "bluesminds",
+      "working": false,
+      "latencyMs": 19653,
+      "httpStatus": 429,
+      "error": "[bluesminds/qwen-max] [429]: Unknown error (reset after 3s)"
+    },
+    {
+      "model": "cerebras/zai-glm-4.7",
+      "provider": "cerebras",
+      "working": false,
+      "latencyMs": 1963,
+      "httpStatus": 502,
+      "error": "[cerebras/zai-glm-4.7] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "cerebras/gemma-4-31b",
+      "provider": "cerebras",
+      "working": true,
+      "latencyMs": 4069,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cerebras/gpt-oss-120b",
+      "provider": "cerebras",
+      "working": false,
+      "latencyMs": 514,
+      "httpStatus": 502,
+      "error": "[cerebras/gpt-oss-120b] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "cohere/command-a-reasoning-08-2025",
+      "provider": "cohere",
+      "working": true,
+      "latencyMs": 689,
+      "httpStatus": 200,
+      "content": "Okay, the user wants me to reply with exactly \"OK\". Let me"
+    },
+    {
+      "model": "cohere/command-a-vision-07-2025",
+      "provider": "cohere",
+      "working": true,
+      "latencyMs": 502,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cohere/command-a-03-2025",
+      "provider": "cohere",
+      "working": true,
+      "latencyMs": 541,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cohere/command-r7b-12-2024",
+      "provider": "cohere",
+      "working": true,
+      "latencyMs": 528,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cohere/command-r-plus-08-2024",
+      "provider": "cohere",
+      "working": true,
+      "latencyMs": 713,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "cohere/command-r-08-2024",
+      "provider": "cohere",
+      "working": true,
+      "latencyMs": 1938,
+      "httpStatus": 200,
+      "content": "OK."
+    },
+    {
+      "model": "codestral/codestral-2508",
+      "provider": "codestral",
+      "working": true,
+      "latencyMs": 450,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "codestral/codestral-latest",
+      "provider": "codestral",
+      "working": true,
+      "latencyMs": 464,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "gemini/gemini-3.1-pro-preview",
+      "provider": "gemini",
+      "working": false,
+      "latencyMs": 5065,
+      "httpStatus": 429,
+      "error": "All credentials for model gemini-3.1-pro-preview are cooling down"
+    },
+    {
+      "model": "gemini/gemini-3-flash-preview",
+      "provider": "gemini",
+      "working": false,
+      "latencyMs": 65022,
+      "error": "The operation timed out."
+    },
+    {
+      "model": "gemini/gemini-3.1-flash-lite",
+      "provider": "gemini",
+      "working": true,
+      "latencyMs": 1937,
+      "httpStatus": 200,
+      "empty": true
+    },
+    {
+      "model": "gemini/gemini-3.5-flash",
+      "provider": "gemini",
+      "working": true,
+      "latencyMs": 5030,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "gemini/gemini-3.1-flash-tts-preview",
+      "provider": "gemini",
+      "working": false,
+      "latencyMs": 498,
+      "httpStatus": 400,
+      "error": "[400]: Thinking is not enabled for this model"
+    },
+    {
+      "model": "gemini/gemini-2.5-pro",
+      "provider": "gemini",
+      "working": false,
+      "latencyMs": 5417,
+      "httpStatus": 429,
+      "error": "All credentials for model gemini-2.5-pro are cooling down"
+    },
+    {
+      "model": "gemini/gemini-2.5-flash",
+      "provider": "gemini",
+      "working": true,
+      "latencyMs": 1889,
+      "httpStatus": 200,
+      "empty": true
+    },
+    {
+      "model": "gemini/gemini-2.5-flash-lite",
+      "provider": "gemini",
+      "working": true,
+      "latencyMs": 2110,
+      "httpStatus": 200,
+      "empty": true
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "working": false,
+      "latencyMs": 1239,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient Balance"
+    },
+    {
+      "model": "deepseek/deepseek-v4-flash",
+      "provider": "deepseek",
+      "working": false,
+      "latencyMs": 7,
+      "httpStatus": 404,
+      "error": "No active credentials for provider: deepseek"
+    },
+    {
+      "model": "pollinations/openai",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 5944,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/openai-fast",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 952,
+      "httpStatus": 502,
+      "error": "[pollinations/openai-fast] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "pollinations/openai-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 4878,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/qwen-coder",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 4479,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/mistral",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 285,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/gemini",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 285,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/gemini-flash-lite-3.1",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 286,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/gemini-fast",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 291,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/deepseek",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 285,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/grok",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 280,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/grok-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 280,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/gemini-search",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 275,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/midijourney",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 282,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/midijourney-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 269,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/claude-fast",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 280,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/claude",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 380,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/claude-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 505,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/perplexity-fast",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 304,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/perplexity-reasoning",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 280,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/kimi",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 276,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/gemini-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 301,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/nova-fast",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 328,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/nova",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 283,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/glm",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 302,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/minimax",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 291,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/mistral-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 478,
+      "httpStatus": 400,
+      "error": "[400]: Invalid model or alias: \\"
+    },
+    {
+      "model": "pollinations/polly",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 269,
+      "httpStatus": 400,
+      "error": "[400]: Invalid model or alias: \\"
+    },
+    {
+      "model": "pollinations/qwen-coder-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 271,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/qwen-large",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 435,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/qwen-vision",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 269,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "pollinations/qwen-safety",
+      "provider": "pollinations",
+      "working": false,
+      "latencyMs": 301,
+      "httpStatus": 401,
+      "error": "[401]: Authentication required. Please provide an API key via Authorization header (Bearer [REDACTED]) or ?key= query parameter."
+    },
+    {
+      "model": "fireworks/deepseek-v4-flash",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 7648,
+      "httpStatus": 412,
+      "error": "[fireworks/deepseek-v4-flash] [412]: Account a13ilab-xaloh4r4y8ch is suspended, possibly due to reaching the monthly spending limit or failure to pay past invoices. Please go to https://fireworks.ai/a"
+    },
+    {
+      "model": "fireworks/deepseek-v4-pro",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 10555,
+      "httpStatus": 412,
+      "error": "[fireworks/deepseek-v4-pro] [412]: Account a13ilab-xaloh4r4y8ch is suspended, possibly due to reaching the monthly spending limit or failure to pay past invoices. Please go to https://fireworks.ai/acc"
+    },
+    {
+      "model": "fireworks/glm-5p1",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 6502,
+      "httpStatus": 404,
+      "error": "[fireworks/glm-5p1] [404]: Model not found, inaccessible, and/or not deployed (reset after 2s)"
+    },
+    {
+      "model": "fireworks/gpt-oss-120b",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 8391,
+      "httpStatus": 412,
+      "error": "[fireworks/gpt-oss-120b] [412]: Account abdalhamid-mahrous-b is suspended, possibly due to reaching the monthly spending limit or failure to pay past invoices. Please go to https://fireworks.ai/accoun"
+    },
+    {
+      "model": "fireworks/gpt-oss-20b",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 7977,
+      "httpStatus": 412,
+      "error": "[fireworks/gpt-oss-20b] [412]: Account abdalhamid-mahrous-b is suspended, possibly due to reaching the monthly spending limit or failure to pay past invoices. Please go to https://fireworks.ai/account"
+    },
+    {
+      "model": "fireworks/kimi-k2p5",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 8555,
+      "httpStatus": 404,
+      "error": "[fireworks/kimi-k2p5] [404]: Model not found, inaccessible, and/or not deployed (reset after 3s)"
+    },
+    {
+      "model": "fireworks/kimi-k2p6",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 3913,
+      "httpStatus": 412,
+      "error": "[fireworks/kimi-k2p6] [412]: Account abdalhamid-mahrous-b is suspended, possibly due to reaching the monthly spending limit or failure to pay past invoices. Please go to https://fireworks.ai/account/b"
+    },
+    {
+      "model": "fireworks/minimax-m2p5",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 5024,
+      "httpStatus": 404,
+      "error": "[fireworks/minimax-m2p5] [404]: Model not found, inaccessible, and/or not deployed (reset after 2s)"
+    },
+    {
+      "model": "fireworks/minimax-m2p7",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 6260,
+      "httpStatus": 412,
+      "error": "[fireworks/minimax-m2p7] [412]: Account abdalhamid-mahrous-b is suspended, possibly due to reaching the monthly spending limit or failure to pay past invoices. Please go to https://fireworks.ai/accoun"
+    },
+    {
+      "model": "fireworks/qwen3p6-plus",
+      "provider": "fireworks",
+      "working": false,
+      "latencyMs": 3943,
+      "httpStatus": 404,
+      "error": "[fireworks/qwen3p6-plus] [404]: Model not found, inaccessible, and/or not deployed (reset after 1m 50s)"
+    },
+    {
+      "model": "github-models/cohere/cohere-command-a",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 12954,
+      "httpStatus": 410,
+      "error": "[github-models/cohere/cohere-command-a] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 2s)"
+    },
+    {
+      "model": "github-models/deepseek/deepseek-r1-0528",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10859,
+      "httpStatus": 410,
+      "error": "[github-models/deepseek/deepseek-r1-0528] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/deepseek/deepseek-v3-0324",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 9216,
+      "httpStatus": 410,
+      "error": "[github-models/deepseek/deepseek-v3-0324] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/meta/llama-4-maverick-17b-128e-instruct-fp8",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 9989,
+      "httpStatus": 410,
+      "error": "[github-models/meta/llama-4-maverick-17b-128e-instruct-fp8] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 2s)"
+    },
+    {
+      "model": "github-models/meta/llama-3.3-70b-instruct",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 8237,
+      "httpStatus": 410,
+      "error": "[github-models/meta/llama-3.3-70b-instruct] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/meta/llama-4-scout-17b-16e-instruct",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 14720,
+      "httpStatus": 410,
+      "error": "[github-models/meta/llama-4-scout-17b-16e-instruct] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/microsoft/phi-4-multimodal-instruct",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10421,
+      "httpStatus": 410,
+      "error": "[github-models/microsoft/phi-4-multimodal-instruct] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/microsoft/phi-4-reasoning",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10433,
+      "httpStatus": 410,
+      "error": "[github-models/microsoft/phi-4-reasoning] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/mistral-ai/codestral-2501",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10728,
+      "httpStatus": 410,
+      "error": "[github-models/mistral-ai/codestral-2501] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 2s)"
+    },
+    {
+      "model": "github-models/mistral-ai/mistral-medium-2505",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10065,
+      "httpStatus": 410,
+      "error": "[github-models/mistral-ai/mistral-medium-2505] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/gpt-4.1",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 14645,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-4.1] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 2s)"
+    },
+    {
+      "model": "github-models/openai/gpt-4.1-mini",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10016,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-4.1-mini] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/gpt-4o",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 10024,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-4o] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/gpt-4o-mini",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 22274,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-4o-mini] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/gpt-5",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 13253,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-5] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/gpt-5-chat",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 19773,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-5-chat] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/gpt-5-mini",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 12931,
+      "httpStatus": 410,
+      "error": "[github-models/openai/gpt-5-mini] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/o3",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 12217,
+      "httpStatus": 410,
+      "error": "[github-models/openai/o3] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "github-models/openai/o4-mini",
+      "provider": "github-models",
+      "working": false,
+      "latencyMs": 15609,
+      "httpStatus": 410,
+      "error": "[github-models/openai/o4-mini] [410]: GitHub Models is temporarily unavailable as part of a scheduled retirement brownout. (reset after 3s)"
+    },
+    {
+      "model": "groq/meta-llama/llama-4-scout-17b-16e-instruct",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 16916,
+      "httpStatus": 403,
+      "error": "[groq/meta-llama/llama-4-scout-17b-16e-instruct] [403]: Access denied. Please check your network settings. (reset after 3s)"
+    },
+    {
+      "model": "groq/llama-3.3-70b-versatile",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 11882,
+      "httpStatus": 403,
+      "error": "[groq/llama-3.3-70b-versatile] [403]: Access denied. Please check your network settings. (reset after 2s)"
+    },
+    {
+      "model": "groq/openai/gpt-oss-120b",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 14091,
+      "httpStatus": 403,
+      "error": "[groq/openai/gpt-oss-120b] [403]: Access denied. Please check your network settings. (reset after 2s)"
+    },
+    {
+      "model": "groq/openai/gpt-oss-20b",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 14325,
+      "httpStatus": 403,
+      "error": "[groq/openai/gpt-oss-20b] [403]: Access denied. Please check your network settings. (reset after 2s)"
+    },
+    {
+      "model": "groq/qwen/qwen3-32b",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 10792,
+      "httpStatus": 403,
+      "error": "[groq/qwen/qwen3-32b] [403]: Access denied. Please check your network settings. (reset after 3s)"
+    },
+    {
+      "model": "groq/qwen/qwen3.6-27b",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 9516,
+      "httpStatus": 403,
+      "error": "[groq/qwen/qwen3.6-27b] [403]: Access denied. Please check your network settings. (reset after 3s)"
+    },
+    {
+      "model": "groq/openai/gpt-oss-safeguard-20b",
+      "provider": "groq",
+      "working": false,
+      "latencyMs": 9148,
+      "httpStatus": 403,
+      "error": "[groq/openai/gpt-oss-safeguard-20b] [403]: Access denied. Please check your network settings. (reset after 3s)"
+    },
+    {
+      "model": "llm7/gpt-4o-mini-2024-07-18",
+      "provider": "llm7",
+      "working": false,
+      "latencyMs": 535,
+      "httpStatus": 400,
+      "error": "[400]: Model 'gpt-4o-mini-2024-07-18' is currently unavailable."
+    },
+    {
+      "model": "llm7/gpt-4.1-nano-2025-04-14",
+      "provider": "llm7",
+      "working": false,
+      "latencyMs": 359,
+      "httpStatus": 400,
+      "error": "[400]: Model 'gpt-4.1-nano-2025-04-14' is currently unavailable."
+    },
+    {
+      "model": "llm7/deepseek-r1-0528",
+      "provider": "llm7",
+      "working": false,
+      "latencyMs": 282,
+      "httpStatus": 400,
+      "error": "[400]: Model 'deepseek-r1-0528' is currently unavailable."
+    },
+    {
+      "model": "llm7/qwen2.5-coder-32b-instruct",
+      "provider": "llm7",
+      "working": false,
+      "latencyMs": 324,
+      "httpStatus": 400,
+      "error": "[400]: Model 'qwen2.5-coder-32b-instruct' is currently unavailable."
+    },
+    {
+      "model": "morph/morph-v3-large",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 8609,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "morph/morph-v3-fast",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 7049,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "morph/morph-glm52-744b",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 5565,
+      "httpStatus": 200,
+      "content": "1.  **Analyze the Request:**\n    *   Input: \""
+    },
+    {
+      "model": "morph/morph-qwen35-397b",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 5502,
+      "httpStatus": 200,
+      "content": "Here's a thinking process:\n\n1.  **Analyze User Input:**"
+    },
+    {
+      "model": "morph/morph-qwen36-27b",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 4080,
+      "httpStatus": 200,
+      "content": "Here's a thinking process:\n\n1.  **Analyze User Input**:"
+    },
+    {
+      "model": "morph/morph-minimax3-428b",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 4758,
+      "httpStatus": 200,
+      "content": "The user is asking me to reply with exactly \"OK\". I should comply with"
+    },
+    {
+      "model": "morph/morph-dsv4flash",
+      "provider": "morph",
+      "working": true,
+      "latencyMs": 2768,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "inception/mercury-2",
+      "provider": "inception",
+      "working": false,
+      "latencyMs": 1132,
+      "httpStatus": 502,
+      "error": "[inception/mercury-2] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "openrouter/auto",
+      "provider": "openrouter",
+      "working": false,
+      "latencyMs": 2216,
+      "httpStatus": 402,
+      "error": "[402]: Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits"
+    },
+    {
+      "model": "openadapter/glm-4.7",
+      "provider": "openadapter",
+      "working": false,
+      "latencyMs": 3056,
+      "httpStatus": 502,
+      "error": "[openadapter/glm-4.7] upstream returned an empty response without usable output"
+    },
+    {
+      "model": "devin-cli/swe-1-7-lightning",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15460,
+      "httpStatus": 502,
+      "error": "[devin-cli/swe-1-7-lightning] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/swe-1-7",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15438,
+      "httpStatus": 502,
+      "error": "[devin-cli/swe-1-7] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/swe-1-6-fast",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 14292,
+      "httpStatus": 502,
+      "error": "[devin-cli/swe-1-6-fast] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/swe-1-6",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 14222,
+      "httpStatus": 502,
+      "error": "[devin-cli/swe-1-6] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-5-fable-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 13803,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-5-fable-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-5-fable-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 12872,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-5-fable-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-5-fable-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15320,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-5-fable-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-5-fable-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15278,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-5-fable-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-5-fable-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15281,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-5-fable-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-8-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15231,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-8-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-8-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15220,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-8-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-8-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15225,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-8-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-8-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15377,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-8-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-8-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15340,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-8-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-7-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15341,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-7-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-7-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15300,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-7-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-7-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15295,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-7-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-7-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15318,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-7-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-7-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15359,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-7-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-6-thinking-1m",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15339,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-6-thinking-1m] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-6-thinking",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15298,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-6-thinking] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-6-1m",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15312,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-6-1m] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-opus-4-6",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15327,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-opus-4-6] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-5-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15261,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-5-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-5-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15737,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-5-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-5-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15702,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-5-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-5-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15720,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-5-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-5-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15677,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-5-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-4-6-thinking-1m",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15667,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-4-6-thinking-1m] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-4-6-thinking",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15684,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-4-6-thinking] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-4-6-1m",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15369,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-4-6-1m] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/claude-sonnet-4-6",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15364,
+      "httpStatus": 502,
+      "error": "[devin-cli/claude-sonnet-4-6] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-sol-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15321,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-sol-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-sol-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15332,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-sol-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-sol-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15364,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-sol-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-sol-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15289,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-sol-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-sol-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15461,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-sol-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-terra-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15452,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-terra-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-terra-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15464,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-terra-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-terra-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15391,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-terra-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-terra-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15415,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-terra-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-terra-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15364,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-terra-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-luna-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15380,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-luna-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-luna-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15437,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-luna-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-luna-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15378,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-luna-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-luna-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15351,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-luna-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-6-luna-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15357,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-6-luna-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-5-xhigh",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15326,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-5-xhigh] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-5-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15302,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-5-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-5-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15298,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-5-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gpt-5-5-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15305,
+      "httpStatus": 502,
+      "error": "[devin-cli/gpt-5-5-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gemini-3-1-pro-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15248,
+      "httpStatus": 502,
+      "error": "[devin-cli/gemini-3-1-pro-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gemini-3-1-pro-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15272,
+      "httpStatus": 502,
+      "error": "[devin-cli/gemini-3-1-pro-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gemini-3-5-flash-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15205,
+      "httpStatus": 502,
+      "error": "[devin-cli/gemini-3-5-flash-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gemini-3-5-flash-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15313,
+      "httpStatus": 502,
+      "error": "[devin-cli/gemini-3-5-flash-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gemini-3-5-flash-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15304,
+      "httpStatus": 502,
+      "error": "[devin-cli/gemini-3-5-flash-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/gemini-3-5-flash-minimal",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15289,
+      "httpStatus": 502,
+      "error": "[devin-cli/gemini-3-5-flash-minimal] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/grok-4-5-high",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15257,
+      "httpStatus": 502,
+      "error": "[devin-cli/grok-4-5-high] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/grok-4-5-medium",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15250,
+      "httpStatus": 502,
+      "error": "[devin-cli/grok-4-5-medium] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/grok-4-5-low",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15288,
+      "httpStatus": 502,
+      "error": "[devin-cli/grok-4-5-low] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/glm-5-2-max-1m",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15317,
+      "httpStatus": 502,
+      "error": "[devin-cli/glm-5-2-max-1m] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/glm-5-2-max",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15322,
+      "httpStatus": 502,
+      "error": "[devin-cli/glm-5-2-max] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/glm-5-2-1m",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15302,
+      "httpStatus": 502,
+      "error": "[devin-cli/glm-5-2-1m] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/glm-5-2",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15270,
+      "httpStatus": 502,
+      "error": "[devin-cli/glm-5-2] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/deepseek-v4",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15351,
+      "httpStatus": 502,
+      "error": "[devin-cli/deepseek-v4] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/nemotron-3-ultra-nvfp4",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15246,
+      "httpStatus": 502,
+      "error": "[devin-cli/nemotron-3-ultra-nvfp4] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "devin-cli/kimi-k2-7",
+      "provider": "devin-cli",
+      "working": false,
+      "latencyMs": 15298,
+      "httpStatus": 502,
+      "error": "[devin-cli/kimi-k2-7] Devin CLI exited with code 1 (reset after 5s)"
+    },
+    {
+      "model": "claude-web/claude-fable-5",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 4458,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-fable-5] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "claude-web/claude-opus-5",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 4514,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-opus-5] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "claude-web/claude-opus-4-8",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 4802,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-opus-4-8] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "claude-web/claude-opus-4-7",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 5082,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-opus-4-7] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "claude-web/claude-opus-4-6",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 5377,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-opus-4-6] [403]: Claude Web API error (403) (reset after 2s)"
+    },
+    {
+      "model": "claude-web/claude-sonnet-5",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 15,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-sonnet-5] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "claude-web/claude-sonnet-4-6",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 18,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-sonnet-4-6] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "claude-web/claude-haiku-4-5-20251001",
+      "provider": "claude-web",
+      "working": false,
+      "latencyMs": 46,
+      "httpStatus": 403,
+      "error": "[claude-web/claude-haiku-4-5-20251001] [403]: Claude Web API error (403) (reset after 3s)"
+    },
+    {
+      "model": "github/claude-fable-5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1466,
+      "httpStatus": 400,
+      "error": "[github/claude-fable-5] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-opus-5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1536,
+      "httpStatus": 400,
+      "error": "[github/claude-opus-5] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-opus-4.8-fast",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 616,
+      "httpStatus": 400,
+      "error": "[github/claude-opus-4.8-fast] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-opus-4.8",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1262,
+      "httpStatus": 400,
+      "error": "[github/claude-opus-4.8] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-opus-4.7",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1230,
+      "httpStatus": 400,
+      "error": "[github/claude-opus-4.7] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-sonnet-4.6",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1231,
+      "httpStatus": 400,
+      "error": "[github/claude-sonnet-4.6] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-opus-4.5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 633,
+      "httpStatus": 400,
+      "error": "[github/claude-opus-4-5-20251101] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-sonnet-5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1278,
+      "httpStatus": 400,
+      "error": "[github/claude-sonnet-5] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-sonnet-4.5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 630,
+      "httpStatus": 400,
+      "error": "[github/claude-sonnet-4.5] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/claude-haiku-4.5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 621,
+      "httpStatus": 400,
+      "error": "[github/claude-haiku-4.5] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gemini-3.1-pro-preview",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 1272,
+      "httpStatus": 400,
+      "error": "[github/gemini-3.1-pro-preview] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gemini-3.5-flash",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 606,
+      "httpStatus": 400,
+      "error": "[github/gemini-3.5-flash] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.6-sol",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 638,
+      "httpStatus": 400,
+      "error": "[github/gpt-5.6-sol] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.6-terra",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 627,
+      "httpStatus": 400,
+      "error": "[github/gpt-5.6-terra] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.6-luna",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 661,
+      "httpStatus": 400,
+      "error": "[github/gpt-5.6-luna] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.5",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 645,
+      "httpStatus": 400,
+      "error": "[github/gpt-5.5] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.4",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 650,
+      "httpStatus": 400,
+      "error": "[github/gpt-5.4] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.4-mini",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 614,
+      "httpStatus": 400,
+      "error": "[github/gpt-5.4-mini] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-5.3-codex",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 683,
+      "httpStatus": 400,
+      "error": "[400]: The requested model is not available for integrator \\"
+    },
+    {
+      "model": "github/gpt-5-mini",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 658,
+      "httpStatus": 400,
+      "error": "[github/gpt-5-mini] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/gpt-4o-2024-11-20",
+      "provider": "github",
+      "working": true,
+      "latencyMs": 1592,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "github/gpt-4o-mini",
+      "provider": "github",
+      "working": true,
+      "latencyMs": 1254,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "github/gpt-4-0125-preview",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 623,
+      "httpStatus": 400,
+      "error": "[400]: The requested model is not supported."
+    },
+    {
+      "model": "github/kimi-k2.7-code",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 670,
+      "httpStatus": 400,
+      "error": "[github/kimi-k2.7-code] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/mai-code-1-flash",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 631,
+      "httpStatus": 400,
+      "error": "[github/mai-code-1-flash] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "github/oswe-vscode-prime",
+      "provider": "github",
+      "working": false,
+      "latencyMs": 291,
+      "httpStatus": 400,
+      "error": "[github/oswe-vscode-prime] [400]: The requested model is not supported. (reset after 2m)"
+    },
+    {
+      "model": "grok-cli/grok-4.5",
+      "provider": "grok-cli",
+      "working": true,
+      "latencyMs": 2640,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "grok-cli/grok-composer-2.5-fast",
+      "provider": "grok-cli",
+      "working": true,
+      "latencyMs": 2787,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "kilocode/openrouter/free",
+      "provider": "kilocode",
+      "working": true,
+      "latencyMs": 13416,
+      "httpStatus": 200,
+      "content": "The user says: \"Reply with exactly: OK\". They want the assistant to"
+    },
+    {
+      "model": "kilocode/qwen/qwen3.6-plus",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 732,
+      "httpStatus": 402,
+      "error": "[kilocode/qwen/qwen3.6-plus] [402]: Add credits to continue, or switch to a free model (reset after 2m)"
+    },
+    {
+      "model": "kilocode/qwen/qwen3.5-397b-a17b",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 721,
+      "httpStatus": 402,
+      "error": "[kilocode/qwen/qwen3.5-397b-a17b] [402]: Add credits to continue, or switch to a free model (reset after 2m)"
+    },
+    {
+      "model": "kilocode/openai/gpt-5.5",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 3427,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/openai/gpt-5.4-mini",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 3347,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/anthropic/claude-opus-4.7",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 3362,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/anthropic/claude-sonnet-4.6",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 3342,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/anthropic/claude-haiku-4.5",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 3351,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/google/gemini-3.1-pro-preview",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 3363,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/google/gemini-3-flash-preview",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 381,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/google/gemini-3.1-flash-lite",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 352,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/deepseek/deepseek-v4-pro",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 327,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/deepseek/deepseek-v4-flash",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 354,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "kilocode/moonshotai/kimi-k2.6",
+      "provider": "kilocode",
+      "working": false,
+      "latencyMs": 389,
+      "httpStatus": 401,
+      "error": "[401]: You need to sign in to use this model."
+    },
+    {
+      "model": "zenmux/google/gemini-3.1-pro-preview",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 20201,
+      "httpStatus": 403,
+      "error": "[zenmux/google/gemini-3.1-pro-preview] [403]: You have no permission to access this resource (reset after 2s)"
+    },
+    {
+      "model": "zenmux/google/gemini-3-flash-preview",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 18026,
+      "httpStatus": 403,
+      "error": "[zenmux/google/gemini-3-flash-preview] [403]: You have no permission to access this resource (reset after 3s)"
+    },
+    {
+      "model": "zenmux/openai/gpt-5",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 18293,
+      "httpStatus": 403,
+      "error": "[zenmux/openai/gpt-5] [403]: You have no permission to access this resource (reset after 3s)"
+    },
+    {
+      "model": "zenmux/anthropic/claude-sonnet-4.5",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 21956,
+      "httpStatus": 403,
+      "error": "[zenmux/anthropic/claude-sonnet-4.5] [403]: You have no permission to access this resource (reset after 2s)"
+    },
+    {
+      "model": "zenmux/anthropic/claude-opus-4.5",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 17942,
+      "httpStatus": 403,
+      "error": "[zenmux/claude-opus-4-5-20251101] [403]: You have no permission to access this resource (reset after 2s)"
+    },
+    {
+      "model": "zenmux/deepseek/deepseek-chat",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 12181,
+      "httpStatus": 403,
+      "error": "[zenmux/deepseek/deepseek-chat] [403]: You have no permission to access this resource (reset after 3s)"
+    },
+    {
+      "model": "zenmux/x-ai/grok-4.1-fast",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 12388,
+      "httpStatus": 403,
+      "error": "[zenmux/x-ai/grok-4.1-fast] [403]: You have no permission to access this resource (reset after 3s)"
+    },
+    {
+      "model": "zenmux/mistralai/mistral-large-2512",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 11210,
+      "httpStatus": 403,
+      "error": "[zenmux/mistralai/mistral-large-2512] [403]: You have no permission to access this resource (reset after 3s)"
+    },
+    {
+      "model": "zenmux/z-ai/glm-4.6v-flash",
+      "provider": "zenmux",
+      "working": false,
+      "latencyMs": 11120,
+      "httpStatus": 403,
+      "error": "[zenmux/z-ai/glm-4.6v-flash] [403]: You have no permission to access this resource (reset after 3s)"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/grok-4.5",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": true,
+      "latencyMs": 2096,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "openai-compatible-chat-5406e7fb-0a12-42ef-8608-75ae50e48c9a/claude-sonnet-4-6",
+      "provider": "openai-compatible-chat-5406e7fb-0a12-42ef-8608-75ae50e48c9a",
+      "working": false,
+      "latencyMs": 36116,
+      "httpStatus": 403,
+      "error": "[openai-compatible-chat-5406e7fb-0a12-42ef-8608-75ae50e48c9a/claude-sonnet-4-6] [403]: Paid subscription is required to use this endpoint. (reset after 24s)"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/gemini-3.6-flash",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": true,
+      "latencyMs": 1944,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/gpt 5.5",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": false,
+      "latencyMs": 18340,
+      "httpStatus": 503,
+      "error": "[openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/gpt 5.5] [503]: no available channel for group default and model gpt 5.5 (distributor) (request id: 20260807173631222102783coGdipOv) (reset"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/gpot",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": false,
+      "latencyMs": 13731,
+      "httpStatus": 503,
+      "error": "[openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/gpot] [503]: no available channel for group default and model gpot (distributor) (request id: 20260807173626739230172LkzTOApy) (reset after"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/vs",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": false,
+      "latencyMs": 19453,
+      "httpStatus": 503,
+      "error": "[openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/vs] [503]: no available channel for group default and model vs (distributor) (request id: 20260807173638946972984XcAdrIUY) (reset after 7s)"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/fd",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": false,
+      "latencyMs": 19213,
+      "httpStatus": 503,
+      "error": "[openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/fd] [503]: no available channel for group default and model fd (distributor) (request id: 20260807173639288985448GaXTxOHa) (reset after 7s)"
+    },
+    {
+      "model": "openai-compatible-chat-dd20a243-6901-44ab-9e7d-a14f56016af2/grok-4.5-free",
+      "provider": "openai-compatible-chat-dd20a243-6901-44ab-9e7d-a14f56016af2",
+      "working": true,
+      "latencyMs": 10979,
+      "httpStatus": 200,
+      "content": "OK"
+    },
+    {
+      "model": "openai-compatible-chat-dfaa8abc-3a4e-4731-b27f-3049b096a742/minimax-m2.7",
+      "provider": "openai-compatible-chat-dfaa8abc-3a4e-4731-b27f-3049b096a742",
+      "working": false,
+      "latencyMs": 704,
+      "httpStatus": 402,
+      "error": "[openai-compatible-chat-dfaa8abc-3a4e-4731-b27f-3049b096a742/minimax-m2.7] [402]: Credit balance is empty. Add credits or enable auto-reload to resume requests. (reset after 2m)"
+    },
+    {
+      "model": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/k",
+      "provider": "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+      "working": false,
+      "latencyMs": 14654,
+      "httpStatus": 503,
+      "error": "[openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918/k] [503]: no available channel for group default and model k (distributor) (request id: 20260807173642102785445cTubebiW) (reset after 1s)"
+    }
+  ]
+}

@@ -358,6 +358,7 @@ const ENDPOINT_ALLOWLIST = new Set([
 /** Doc files to skip (auto-generated, vendored, or third-party). */
 const SKIP_DOC_FILES = new Set([
   "docs/reference/PROVIDER_REFERENCE.md", // auto-generated from providers.ts
+  "docs/reference/MODEL_REFERENCE.md", // auto-generated from the provider model registries
   "docs/openapi.yaml",
   "docs/i18n", // translations — separate workflow
   // Design / research / plan docs: by definition describe not-yet-built files and

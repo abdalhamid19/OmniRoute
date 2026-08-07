@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WORKING_CONNECTIONS_REPORT_AR.md",
+                "file": "reference/CODING_MODELS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WORKING_CONNECTIONS_REPORT_AR"
+              "title": "CODING_MODELS"
             }
           }
         ]
@@ -190,12 +190,15 @@
   },
   "active": "dbff632311ae9ae5",
   "lastOpenFiles": [
+    "WORKING_CONNECTIONS_REPORT_AR.md",
+    "reference/CODING_MODELS.md",
+    "reference/WORKING_MODELS.md",
+    "reference/MODEL_REFERENCE.md",
     "CONNECTION_STATUS_REPORT_AR.md",
     "routing/AUTO-CODING-AR.md",
     "routing/AUTO-CODING-COMBO-REPORT.md",
     "KIMI_K3_REPORT.md",
     "combo-context-requirements.md",
-    "WORKING_CONNECTIONS_REPORT_AR.md",
     "routing/AUTO-CODING.md",
     "INCIDENT_RESPONSE.md",
     "MODEL_TEST_REPORT.md"
