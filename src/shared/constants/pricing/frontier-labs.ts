@@ -354,6 +354,21 @@ export const DEFAULT_PRICING_FRONTIER = {
       reasoning: 0.75,
       cache_creation: 0.3,
     },
+    // docs.x.ai — standard tier (< 200k prompt tokens)
+    "grok-4.6": {
+      input: 2.0,
+      output: 6.0,
+      cached: 0.5,
+      reasoning: 6.0,
+      cache_creation: 2.0,
+    },
+    "grok-4.5": {
+      input: 2.0,
+      output: 6.0,
+      cached: 0.3,
+      reasoning: 6.0,
+      cache_creation: 2.0,
+    },
     // Grok-4 Fast Family — ultrabaratos ($0.20/$0.50/M)
     "grok-4-fast-non-reasoning": {
       input: 0.2,

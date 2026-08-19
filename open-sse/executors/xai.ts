@@ -8,14 +8,16 @@ type JsonRecord = Record<string, unknown>;
  * xAI/Grok model ids (open-sse/config/providers/registry/xai/index.ts) that accept
  * a graduated `reasoning_effort`. Kept narrow and reconciled against the REAL
  * catalog rather than upstream's example ids (grok-4/grok-3 do not exist here):
- *   - grok-4.3                  — current-generation flagship, reasoning-capable.
+ *   - grok-4.6                  — current frontier flagship (docs.x.ai).
+ *   - grok-4.5                  — previous frontier flagship.
+ *   - grok-4.3                  — reasoning-capable generation.
  *   - grok-4.20-0309-reasoning  — explicit reasoning variant.
  *
  * grok-4.20-multi-agent-0309 is intentionally left unclassified (neither allow
  * nor deny): its reasoning support is not documented in the local catalog, so
  * we pass it through unchanged rather than guess.
  */
-const REASONING_ALLOWED = ["grok-4.3", "grok-4.20-0309-reasoning"];
+const REASONING_ALLOWED = ["grok-4.6", "grok-4.5", "grok-4.3", "grok-4.20-0309-reasoning"];
 
 /**
  * Model ids that reject `reasoning_effort` outright:

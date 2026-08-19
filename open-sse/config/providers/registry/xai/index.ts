@@ -14,6 +14,8 @@ export const xaiProvider: RegistryEntry = {
   authType: "apikey",
   authHeader: "bearer",
   models: [
+    { id: "grok-4.6", name: "Grok 4.6", contextLength: 500000 },
+    { id: "grok-4.5", name: "Grok 4.5", contextLength: 500000 },
     { id: "grok-4.3", name: "Grok 4.3" },
     { id: "grok-build-0.1", name: "Grok Build 0.1", contextLength: 256000 },
     // Responses-only per upstream 9router#2439: xAI serves this id exclusively

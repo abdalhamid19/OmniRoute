@@ -4,8 +4,24 @@ import assert from "node:assert/strict";
 const { GrokCliExecutor } = await import("@omniroute/open-sse/executors/grok-cli");
 
 // #6288 originally protected the legacy Chat Completions bridge from reasoning
-// fields. Both current models now use Responses; grok-4.5 accepts an effort,
+// fields. Current Grok 4.x models now use Responses and accept an effort,
 // while Composer does not.
+
+test("grok-4.6 preserves Responses reasoning and defaults effort", () => {
+  const executor = new GrokCliExecutor();
+  const body = {
+    model: "grok-4.6",
+    input: [{ role: "user", content: [{ type: "input_text", text: "hi" }] }],
+    reasoning: { effort: "high", summary: "auto" },
+  };
+
+  const out = executor.transformRequest("grok-4.6", body, true, {} as never) as Record<
+    string,
+    unknown
+  >;
+
+  assert.deepEqual(out.reasoning, { effort: "high", summary: "auto" });
+});
 
 test("grok-4.5 preserves Responses reasoning", () => {
   const executor = new GrokCliExecutor();

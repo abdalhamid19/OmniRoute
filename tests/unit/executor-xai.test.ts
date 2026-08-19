@@ -6,6 +6,8 @@ import { getExecutor, hasSpecializedExecutor } from "../../open-sse/executors/in
 import { xaiProvider } from "../../open-sse/config/providers/registry/xai/index.ts";
 
 // Real xai catalog ids (open-sse/config/providers/registry/xai/index.ts):
+//   grok-4.6                          — current frontier flagship
+//   grok-4.5                          — previous frontier flagship
 //   grok-4.3                          — plain, reasoning-capable
 //   grok-build-0.1                    — build/tool model, no reasoning mode
 //   grok-4.20-multi-agent-0309        — neutral (not in either allow/deny list)
@@ -23,7 +25,19 @@ test("XaiExecutor is registered under the 'xai' key and set as the registry exec
 test("XaiExecutor can target the separate xAI OAuth provider config", () => {
   const executor = new XaiExecutor("xai-oauth");
   assert.equal(executor.getProvider(), "xai-oauth");
+  assert.equal(executor.buildUrl("grok-4.6", false), "https://api.x.ai/v1/chat/completions");
   assert.equal(executor.buildUrl("grok-4.5", false), "https://api.x.ai/v1/chat/completions");
+});
+
+test("strips a -{level} suffix from grok-4.6 and sets reasoning_effort", () => {
+  const executor = new XaiExecutor();
+  const body = { model: "grok-4.6-high", messages: [] };
+  const out = executor.transformRequest("grok-4.6-high", body, false, credentials) as Record<
+    string,
+    unknown
+  >;
+  assert.equal(out.model, "grok-4.6");
+  assert.equal(out.reasoning_effort, "high");
 });
 
 test("strips a -{level} suffix from an allow-listed model and sets reasoning_effort", () => {

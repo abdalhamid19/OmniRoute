@@ -46,7 +46,9 @@ const FITNESS_TABLE: Record<string, Record<string, number>> = {
     llama: 0.72,
     mistral: 0.75,
     mixtral: 0.77,
-    // Grok-4 fast — good code, ultra-low latency (1143ms P50)
+    // Grok-4 family — frontier coding + ultra-low latency fast tier
+    "grok-4.6": 0.9,
+    "grok-4.5": 0.88,
     "grok-4-fast": 0.8,
     "grok-4": 0.82,
     "grok-3": 0.8,
@@ -128,6 +130,8 @@ const FITNESS_TABLE: Record<string, Record<string, number>> = {
     "deepseek-chat": 0.74,
     "gemini-flash": 0.72,
     // New models from ClawRouter analysis (2026-03-17):
+    "grok-4.6": 0.86,
+    "grok-4.5": 0.84,
     "grok-4-fast": 0.72, // ultra-fast, suitable for all tasks
     "grok-4": 0.74,
     "grok-3": 0.73,

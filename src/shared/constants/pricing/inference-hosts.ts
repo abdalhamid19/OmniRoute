@@ -218,10 +218,11 @@ export const DEFAULT_PRICING_INFERENCE = {
       reasoning: 21.0,
       cache_creation: 3.5,
     },
-    "gpt-5.6-terra": { input: 1.0, output: 6.0, cached: 0.125, reasoning: 6.0, cache_creation: 1.0 },
-    "grok-4.5": { input: 1.4, output: 4.2, cached: 0.35, reasoning: 4.2, cache_creation: 1.4 },
-    "kimi-k3": { input: 2.1, output: 10.5, cached: 0.2625, reasoning: 10.5, cache_creation: 2.1 },
-    "minimax-m2.7": {
+     "gpt-5.6-terra": { input: 1.0, output: 6.0, cached: 0.125, reasoning: 6.0, cache_creation: 1.0 },
+     "grok-4.6": { input: 2.0, output: 6.0, cached: 0.5, reasoning: 6.0, cache_creation: 2.0 },
+     "grok-4.5": { input: 1.4, output: 4.2, cached: 0.35, reasoning: 4.2, cache_creation: 1.4 },
+     "kimi-k3": { input: 2.1, output: 10.5, cached: 0.2625, reasoning: 10.5, cache_creation: 2.1 },
+     "minimax-m2.7": {
       input: 0.168,
       output: 0.672,
       cached: 0.0525,
