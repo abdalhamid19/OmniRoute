@@ -17,6 +17,7 @@ import {
   normalizeOutputIndex,
   normalizeUpstreamFailure,
   getVisibleResponsesReasoningSummaryText,
+  getClientVisibleResponsesReasoningSummaryText,
 } from "./openai-responses/pureHelpers.ts";
 import { createEventEmitter } from "./openai-responses/eventEmitter.ts";
 import { buildResponsesToolCallItem } from "./responsesToolItem.ts";
@@ -1158,8 +1159,11 @@ function openaiResponsesToOpenAIResponseStream(chunk, state) {
     // #7095/#7176 reconciliation: computed WITHOUT mutating `item`, so an
     // encrypted-only reasoning item (and its `encrypted_content`) is never
     // rewritten with a fabricated `summary` — the placeholder only feeds this
-    // synthetic client-facing delta chunk.
-    const summaryText = getVisibleResponsesReasoningSummaryText(item);
+    // synthetic client-facing delta chunk. `clientFormat` selects which
+    // chat-completions clients (e.g. opencode via grok-cli) see NO reasoning
+    // text for encrypted-only items — the user explicitly does not want the
+    // English placeholder leaking into the reasoning panel.
+    const summaryText = getClientVisibleResponsesReasoningSummaryText(item, state.clientFormat);
     if (!summaryText) return null;
     return buildResponsesReasoningDeltaChunk(state, summaryText);
   }

@@ -197,3 +197,54 @@ export function getVisibleResponsesReasoningSummaryText(item) {
 
   return hasEncryptedReasoning ? ENCRYPTED_REASONING_PLACEHOLDER : "";
 }
+
+/**
+ * Client-format-aware variant of `getVisibleResponsesReasoningSummaryText`.
+ *
+ * The plain helper above preserves the original #7095/#7176 behavior — it
+ * returns the long English placeholder whenever the upstream reasoning item
+ * has `encrypted_content` and no plaintext summary, regardless of whether
+ * the downstream client speaks Responses or Chat Completions.
+ *
+ * That behavior was correct for Codex CLI (a Responses-native client) but
+ * leaks an opaque English sentence into chat-completions clients such as
+ * OpenCode (#gc/grok-4.6 — Grok Build emits encrypted-only reasoning items;
+ * OpenCode reads `delta.reasoning_content` verbatim and renders the
+ * placeholder in its reasoning panel, which is exactly what the user
+ * reported as "doesn't want to write anything in reasoning").
+ *
+ * This helper adds the format as an explicit signal:
+ *   - `"openai-responses"`  → keep the placeholder (Codex CLI needs it)
+ *   - `"openai"` (and any other chat-completions consumer) → return `""` so
+ *     the translator skips emission and the chat client shows nothing.
+ *   - `null` / `undefined`  → preserve the legacy behavior (placeholder),
+ *     so call sites that haven't been updated yet don't change shape.
+ *
+ * `item` is NEVER mutated — the encrypted blob still round-trips to any
+ * subsequent Codex CLI turn (#7176 invariant).
+ */
+export function getClientVisibleResponsesReasoningSummaryText(item, clientFormat) {
+  const existingSummary = extractResponsesReasoningSummaryText(item);
+  if (existingSummary) return existingSummary;
+
+  if (clientFormat === "openai") {
+    // Chat-completions clients must not see the encrypted-placeholder text.
+    // Returning "" here causes the calling translator branch to skip the
+    // reasoning chunk entirely, so the user-facing reasoning panel stays
+    // empty for encrypted-only items — which is what the user explicitly
+    // reported wanting.
+    return "";
+  }
+
+  // Responses-API clients (Codex CLI) keep the legacy placeholder so the
+  // thinking panel still indicates that reasoning happened. Other / unknown
+  // client formats fall through to the original placeholder for backwards
+  // compatibility with call sites that have not been updated.
+  const hasEncryptedReasoning =
+    item &&
+    item.type === "reasoning" &&
+    typeof item.encrypted_content === "string" &&
+    item.encrypted_content.length > 0;
+
+  return hasEncryptedReasoning ? ENCRYPTED_REASONING_PLACEHOLDER : "";
+}

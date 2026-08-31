@@ -174,6 +174,14 @@ type TranslateState = ReturnType<typeof initState> & {
   toolSchemas?: Map<string, Record<string, unknown>> | null;
   customToolNames?: ReadonlySet<string>;
   requestToolIdentityMap?: Map<string, { namespace: string; name: string }> | null;
+  /**
+   * Format the chat client speaks. `openai-responses` (Codex CLI / Responses
+   * endpoints) keeps the long English placeholder for encrypted-only
+   * reasoning items; `openai` (chat-completions clients like opencode) gets
+   * no placeholder text, so the reasoning panel stays empty for items the
+   * upstream only exposed as encrypted_content (#gc/grok-4.6 bug).
+   */
+  clientFormat?: string;
   upstreamError?: {
     status: number;
     type: string;
@@ -764,6 +772,12 @@ export function createSSEStream(options: StreamOptions = {}) {
           toolSchemas: extractToolSchemaMap(body),
           customToolNames,
           requestToolIdentityMap,
+          // Source format → what the chat client speaks. The Responses→Chat
+          // translator uses this to decide whether the long English
+          // placeholder for encrypted-only reasoning items should be emitted
+          // (Codex CLI / Responses clients) or suppressed (Chat Completions
+          // clients like opencode via grok-cli — #gc/grok-4.6 bug).
+          clientFormat: sourceFormat,
         }
       : null;
 

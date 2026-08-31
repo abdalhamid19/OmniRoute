@@ -70,6 +70,32 @@ function isCodexGpt5x(provider?: string | null, model?: string | null): boolean 
 }
 
 /**
+ * Grok CLI (grok-cli / gc) running a Grok-4.5 or Grok-4.6 model at high
+ * reasoning effort shares the same long-cold-start TTFB behavior as Codex
+ * GPT-5.x. Without an adaptive bump, a real Grok-4.6 "high" reasoning phase
+ * routinely blows past the 80s default readiness window, producing a
+ * spurious `STREAM_READINESS_TIMEOUT` (#gc/grok-4.6 timeout bug). Mirror the
+ * Codex bucket so this provider family cannot be misidentified as a stalled
+ * connection.
+ *
+ * Match the canonical Grok-4.x base ids (`grok-4.5`, `grok-4.6`) plus any
+ * hyphenated aliases (`grok-4.6-foo`). The effort must be "high" — either
+ * from the model alias suffix (no current grok-cli alias encodes "high"
+ * this way, but the regex is forward-compatible) or from the body fields.
+ */
+function isGrokCliGrok4xHighReasoning(
+  provider?: string | null,
+  model?: string | null,
+  body?: StreamReadinessBody
+): boolean {
+  const normalizedProvider = (provider || "").toLowerCase();
+  if (normalizedProvider !== "grok-cli") return false;
+  const normalizedModel = (model || "").toLowerCase();
+  if (!/^grok-4\.[56]/.test(normalizedModel)) return false;
+  return isHighReasoningEffort(model, body);
+}
+
+/**
  * High-reasoning Codex GPT-5.x targets do a cold, expensive reasoning warm-up
  * (~78s TTFB) even for small prompts. Detect "high" reasoning effort either from
  * the model alias suffix (`...-high`) or from the request body's reasoning effort
@@ -114,6 +140,11 @@ export function resolveStreamReadinessTimeout(
   const estimatedChars = estimateBodyChars(input.body);
   const codexGpt5x = isCodexGpt5x(input.provider, input.model);
   const codexHighReasoning = codexGpt5x && isHighReasoningEffort(input.model, input.body);
+  const grokCliHighReasoning = isGrokCliGrok4xHighReasoning(
+    input.provider,
+    input.model,
+    input.body
+  );
 
   if (itemCount > VERY_LARGE_ITEM_THRESHOLD) {
     timeoutMs += 45_000;
@@ -150,6 +181,15 @@ export function resolveStreamReadinessTimeout(
   ) {
     timeoutMs += 30_000;
     reasons.push("codex_gpt_5_5_large_responses");
+  }
+
+  // #gc/grok-4.6: Grok-4.5 / Grok-4.6 on the grok-cli provider share the
+  // Codex-style cold-start TTFB when reasoning.effort is "high". Apply the
+  // same +30s bump so this provider family is not misidentified as a stalled
+  // stream when the real reasoning phase runs long.
+  if (grokCliHighReasoning) {
+    timeoutMs += 30_000;
+    reasons.push("grok_cli_grok_4_x_high_reasoning");
   }
 
   // Third-party Claude-format replicas (Minimax M2.7/M3, ZAI, bailian,
