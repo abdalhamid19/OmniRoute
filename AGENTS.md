@@ -13,6 +13,12 @@ with **MCP Server** (104 tools), **A2A v0.3 Protocol**, and **Electron desktop a
 > DB modules 95 · DB migrations 110 · base tables 17 · search providers 11 ·
 > i18n locales 42. **Refresh with `npm run check:docs-all`.**
 
+## Server Access
+
+- SSH target: `erpnext@100.97.81.119` (`ssh erpnext@100.97.81.119`).
+- Before remote changes, verify the active service and its working directory; do not assume a deployment path.
+- Keep passwords, private keys, API keys, tokens, and other credentials out of this file.
+
 ## Doc Accuracy Discipline (read before writing any doc)
 
 > **If `grep -rn "name" src/ open-sse/ bin/` returns nothing, the name does not exist. Do not document it.**
