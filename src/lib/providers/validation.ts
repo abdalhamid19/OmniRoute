@@ -116,9 +116,24 @@ import {
   validateXiaomiMimoProvider,
   buildGitlawbValidators,
 } from "./validation/specialtyInline";
+
+export function isV0VercelApiBaseUrl(baseUrlCandidate: unknown): boolean {
+  if (typeof baseUrlCandidate !== "string" || !baseUrlCandidate.trim()) return false;
+  try {
+    const url = new URL(baseUrlCandidate);
+    return url.hostname.toLowerCase() === "api.v0.dev";
+  } catch {
+    return false;
+  }
+}
+
 // validateCommandCodeProvider + validateClaudeCodeCompatibleProvider have external importers
 // (provider-nodes/validate route + tests) — re-export to preserve the historical public surface.
-export { validateCommandCodeProvider, validateClaudeCodeCompatibleProvider };
+export {
+  validateCommandCodeProvider,
+  validateClaudeCodeCompatibleProvider,
+  validateV0VercelProvider,
+};
 
 // isRetryableProxyTarget + isSecurityBlockError now live in ./validation/transport. Re-export them
 // here to preserve the historical public surface (tests + route handlers import them via this module).
@@ -142,6 +157,13 @@ export async function validateProviderApiKey({ provider, apiKey, providerSpecifi
 
   if (isOpenAICompatibleProvider(provider)) {
     try {
+      // v0 exposes its OpenAI-compatible completion endpoint, but intentionally
+      // does not expose the conventional `/models` probe used by generic
+      // OpenAI-compatible nodes. Reuse the built-in v0 Platform API auth check
+      // when a custom compatible node points at the official v0 host.
+      if (isV0VercelApiBaseUrl(providerSpecificData?.baseUrl)) {
+        return await validateV0VercelProvider({ apiKey, providerSpecificData, isLocal });
+      }
       return await validateOpenAICompatibleProvider({ apiKey, providerSpecificData });
     } catch (error: any) {
       return toValidationErrorResult(error);

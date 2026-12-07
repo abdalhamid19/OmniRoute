@@ -83,6 +83,45 @@ test("non-openai provider is untouched", () => {
   assert.equal(result.reasoning_effort, "high");
 });
 
+test("openai-compatible custom provider (e.g. cometapi proxying openai) strips reasoning on /chat/completions", () => {
+  // Custom openai-compatible-chat-* providers (created via the dashboard with
+  // an OpenAI proxy baseUrl) hit the same upstream 400 as plain `openai` when
+  // their gateway forwards api.openai.com's validation. Mirror the openai
+  // gate for that surface; see the live 400 in the openai-compatible-chat
+  // call log path of gpt-5.6-luna calls.
+  const body = {
+    model: "gpt-5.6-luna",
+    reasoning_effort: "medium",
+    tools: [{ type: "function", function: { name: "bash" } }],
+    messages: [],
+  };
+  const result = stripGpt5ReasoningWhenTools(
+    body,
+    "openai-compatible-chat-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+    "gpt-5.6-luna",
+    "openai"
+  );
+  assert.equal(result.reasoning_effort, undefined);
+});
+
+test("openai-compatible provider routed to /v1/responses keeps reasoning_effort", () => {
+  // When the connection's apiType is "responses", the request already goes
+  // out over /v1/responses (which accepts tools + reasoning natively), so the
+  // strip must not fire.
+  const body = {
+    model: "gpt-5.6-luna",
+    reasoning_effort: "high",
+    tools: [{ type: "function", function: { name: "x" } }],
+  };
+  const result = stripGpt5ReasoningWhenTools(
+    body,
+    "openai-compatible-responses-f183e16e-2a1d-4bda-8b57-2ea331ab8918",
+    "gpt-5.6-luna",
+    "openai-responses"
+  );
+  assert.equal(result.reasoning_effort, "high");
+});
+
 test("non-gpt-5 openai model is untouched", () => {
   const body = {
     model: "gpt-4o",

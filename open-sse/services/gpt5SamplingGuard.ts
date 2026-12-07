@@ -19,6 +19,7 @@
  * Azure Foundry reasoning matrix, openai-python#2072.
  */
 
+import { isOpenAICompatibleProvider } from "@/shared/constants/providers";
 import { FORMATS } from "../translator/formats.ts";
 
 type JsonRecord = Record<string, unknown>;
@@ -118,6 +119,15 @@ function hasFunctionTools(record: JsonRecord): boolean {
  * rather than a model-name list: only strip when the request is actually
  * going out over `/chat/completions`. If a future GPT-5.x family also moves
  * to `/responses`, this guard keeps working with no change needed here.
+ *
+ * OpenAI-compatible custom providers (`openai-compatible-*`, e.g. operators
+ * who proxy gpt-5.x through their own gateway) hit the same upstream
+ * rejection when the gateway is a pass-through to api.openai.com — the 400
+ * text above is forwarded verbatim, so the strip must fire for them too.
+ * We do not extend the gate to all providers because that would silently
+ * drop reasoning on aggregators (e.g. OpenRouter) that accept the combo;
+ * the `openai-compatible-` prefix scopes the fix to the surface that
+ * actually proxies OpenAI's own validation.
  * Port of 9router#2540.
  */
 export function stripGpt5ReasoningWhenTools<T extends Record<string, unknown>>(
@@ -127,7 +137,7 @@ export function stripGpt5ReasoningWhenTools<T extends Record<string, unknown>>(
   targetFormat: string | null | undefined,
   log?: { warn?: (tag: string, message: string) => void } | null
 ): T {
-  if (provider !== "openai") return body;
+  if (provider !== "openai" && !isOpenAICompatibleProvider(provider)) return body;
   if (typeof model !== "string" || !/^gpt-5/i.test(model)) return body;
   // Already routed to /v1/responses (e.g. GPT-5.6, #7242) — that endpoint
   // supports tools + reasoning natively, nothing to strip.

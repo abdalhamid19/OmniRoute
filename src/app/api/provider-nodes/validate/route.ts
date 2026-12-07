@@ -1,7 +1,11 @@
 import { NextResponse } from "next/server";
 import { requireManagementAuth } from "@/lib/api/requireManagementAuth";
 import { getAuditRequestContext, logAuditEvent } from "@/lib/compliance/index";
-import { validateClaudeCodeCompatibleProvider } from "@/lib/providers/validation";
+import {
+  isV0VercelApiBaseUrl,
+  validateClaudeCodeCompatibleProvider,
+  validateV0VercelProvider,
+} from "@/lib/providers/validation";
 import {
   SAFE_OUTBOUND_FETCH_PRESETS,
   SafeOutboundFetchError,
@@ -224,6 +228,19 @@ export async function POST(request) {
     }
 
     // OpenAI Compatible Validation (Default)
+    if (isV0VercelApiBaseUrl(baseUrl)) {
+      const result = await validateV0VercelProvider({
+        apiKey,
+        providerSpecificData: { baseUrl },
+      });
+      return NextResponse.json({
+        valid: !!result.valid,
+        error: result.valid ? null : result.error || "Invalid API key",
+        warning: result.warning || null,
+        method: result.method || null,
+      });
+    }
+
     const openAiBase = baseUrl.replace(/\/$/, "");
     const modelsUrl = `${openAiBase}${modelsPath || "/models"}`;
     const res = await safeOutboundFetch(modelsUrl, {

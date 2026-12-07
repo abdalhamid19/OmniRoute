@@ -10,9 +10,8 @@ const TEST_DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), "omniroute-validate-
 process.env.DATA_DIR = TEST_DATA_DIR;
 
 const core = await import("../../src/lib/db/core.ts");
-const providerNodesValidateRoute = await import(
-  "../../src/app/api/provider-nodes/validate/route.ts"
-);
+const providerNodesValidateRoute =
+  await import("../../src/app/api/provider-nodes/validate/route.ts");
 
 const originalFetch = globalThis.fetch;
 
@@ -55,6 +54,29 @@ function validate(body: Record<string, unknown>) {
     })
   );
 }
+
+test("openai-compatible v0 base URL uses the Platform API auth check", async () => {
+  const calls = installFetchSequence([
+    () => new Response(JSON.stringify({ object: "list", data: [] }), { status: 200 }),
+  ]);
+
+  const res = await validate({
+    baseUrl: "https://api.v0.dev/v1",
+    apiKey: "v0-key",
+    type: "openai-compatible",
+  });
+
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), {
+    valid: true,
+    error: null,
+    warning: null,
+    method: "v0_platform_chats_list",
+  });
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, "https://api.v0.dev/v1/chats?limit=1");
+  assert.equal(calls[0].init.headers.Authorization, "Bearer v0-key");
+});
 
 test("openai-compatible: modelId fallback to /chat/completions succeeds when /models 404", async () => {
   const calls = installFetchSequence([

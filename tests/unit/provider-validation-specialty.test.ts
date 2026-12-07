@@ -387,6 +387,26 @@ test("v0-vercel specialty validator checks the Platform API chats endpoint", asy
   });
 });
 
+test("custom OpenAI-compatible v0 node uses the Platform API validation endpoint", async () => {
+  globalThis.fetch = async (url, init = {}) => {
+    assert.equal(String(url), "https://api.v0.dev/v1/chats?limit=1");
+    assert.equal((init.headers as Record<string, string>).Authorization, "Bearer v0-key");
+    return new Response(JSON.stringify({ object: "list", data: [] }), { status: 200 });
+  };
+
+  const result = await validateProviderApiKey({
+    provider: "openai-compatible-chat-v0-test",
+    apiKey: "v0-key",
+    providerSpecificData: { baseUrl: "https://api.v0.dev/v1" },
+  });
+
+  assert.deepEqual(result, {
+    valid: true,
+    error: null,
+    method: "v0_platform_chats_list",
+  });
+});
+
 test("v0-vercel specialty validator treats auth failures as invalid API key", async () => {
   globalThis.fetch = async (url, init = {}) => {
     assert.equal(String(url), "https://api.v0.dev/v1/chats?limit=1");
